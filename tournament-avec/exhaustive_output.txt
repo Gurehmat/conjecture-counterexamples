@@ -1,0 +1,24 @@
+n=6 k=2 tournaments=56 2-connected=5  max_avec=15/6=2.5000  conjectured=15/6=2.5000  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 110011110110111
+n=8 k=2 tournaments=6880 2-connected=2375  max_avec=22/8=2.7500  conjectured=21/8=2.6250  violators=2  num_attaining_max=2
+  one maximiser (upper triangle): 1101011111101111011111110101
+n=9 k=3 tournaments=191536 3-connected=10232  max_avec=24/9=2.6667  conjectured=24/9=2.6667  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 110001111111001111001111101110110111
+n=10 k=2 tournaments=9733056 2-connected=6535588  max_avec=32/10=3.2000  conjectured=29/10=2.9000  violators=116  num_attaining_max=2
+  one maximiser (upper triangle): 110011111111011111100110111111110111111101101
+n=5 k=1 tournaments=12 1-connected=6  max_avec=13/5=2.6000  conjectured=13/5=2.6000  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 1101111101
+n=6 k=1 tournaments=56 1-connected=35  max_avec=18/6=3.0000  conjectured=18/6=3.0000  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 101011111111101
+n=7 k=1 tournaments=456 1-connected=353  max_avec=24/7=3.4286  conjectured=24/7=3.4286  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 110111111111101111101
+n=8 k=1 tournaments=6880 1-connected=6008  max_avec=31/8=3.8750  conjectured=31/8=3.8750  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 1010111111111111111101111101
+n=9 k=1 tournaments=191536 1-connected=178133  max_avec=39/9=4.3333  conjectured=39/9=4.3333  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 110111111111111110111111111101111101
+n=10 k=1 tournaments=9733056 1-connected=9355949  max_avec=48/10=4.8000  conjectured=48/10=4.8000  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 101011111111111111111111110111111111101111101
+n=3 k=1 tournaments=2 1-connected=1  max_avec=6/3=2.0000  conjectured=6/3=2.0000  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 101
+n=4 k=1 tournaments=4 1-connected=1  max_avec=9/4=2.2500  conjectured=9/4=2.2500  violators=0  num_attaining_max=1
+  one maximiser (upper triangle): 100111

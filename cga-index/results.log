@@ -1,0 +1,61 @@
+2026-11-28 — candidate: Albalahi et al., Contemporary Mathematics 7(3)
+(2026), 3808-3819, DOI 10.37256/cm.7320269420, Conjecture 1.
+
+Ledger checked first: claimed.md was empty. Added this source as checking.
+Follow-up search for the exact title, cGA, K^- and counterexample/proof terms:
+no resolving follow-up found.
+
+The source’s explicit Theorem 1 values supplied a code sanity check:
+  S6: 4.898979485566356 (both implementations), equal to sqrt(24)
+  P6: 1.732050807568877 (both implementations), equal to sqrt(3)
+
+Discovery command run (exit code 0):
+  python conjecture-hunt\codex\hunt_cga.py --exhaustive-n 7 --search-through 12 --restarts 12 --steps 1200
+
+Output:
+  SANITY star S6 edge-list=4.898979485566356 adjacency=4.898979485566356 expected=4.898979485566356
+  SANITY path P6 edge-list=1.732050807568877 adjacency=1.732050807568877 expected=1.732050807568877
+  EXHAUSTIVE n=6 connected-labelled=26704 best=7.568626966596884
+    conjectured=7.568626966596884
+  EXHAUSTIVE n=7 connected-labelled=1866256 best=10.969643211922889
+    conjectured=10.969643211922889
+  LOCAL n=8 conjectured=14.588377407736607 best=14.588377407736607
+  LOCAL n=9 conjectured=18.803263777430992 best=18.803263777430992
+  LOCAL n=10 conjectured=23.027175870989588 best=23.027175870989588
+  LOCAL n=11 conjectured=28.181549665641466 best=28.181549665641466
+  LOCAL n=12 conjectured=33.048152048606937 best=33.530782167846326
+  COUNTEREXAMPLE 12 found; exact edge list is in COUNTEREXAMPLE.md.
+
+Deterministic verifier run (exit code 0):
+  python conjecture-hunt\codex\verify_cga_counterexample.py
+
+Output:
+  counterexample degrees: [6, 9, 11, 11, 6, 6, 9, 10, 6, 11, 5, 6]
+  conjectured graph degrees: [10, 10, 11, 11, 11, 11, 6, 6, 6, 6, 6, 6]
+  counterexample edge-list implementation: 33.530782167846326
+  counterexample adjacency-matrix implementation: 33.530782167846326
+  conjectured graph edge-list implementation: 33.048152048606937
+  conjectured graph adjacency-matrix implementation: 33.048152048606930
+  strict improvement: 0.482630119239388
+  PASS: the n=12 graph is a counterexample to Conjecture 1.
+
+The attempt to install networkx was blocked by outbound-network sandboxing;
+the implemented exhaustive labelled enumeration is dependency-free.
+
+2026-11-28 — family extension requested by user.
+Added K_a join K_{b,c} to verify_cga_counterexample.py. The source graph
+K^-_r join complement(K_{n-r}), r=floor(n/2), is K_{r-2} join K_{2,n-r}.
+The verifier now scans every positive (a,b,c) with b<=c for every n=12..200,
+checks each selected graph through the formula, edge-list, and adjacency-matrix
+implementations, and asserts a strict improvement over the source graph.
+
+Command run (exit code 0):
+  python conjecture-hunt\codex\verify_cga_counterexample.py
+
+Key output:
+  K_3 join K_{3,6} formula implementation: 33.677571329935361
+  K_3 join K_{3,6} edge-list implementation: 33.677571329935382
+  K_3 join K_{3,6} adjacency-matrix implementation: 33.677571329935375
+  n=12 best (3,3,6): 33.677571329935 versus 33.048152048607
+  n=200 best (54,42,104): 9767.421732193343 versus 8665.027531595217
+  PASS: K_a join K_{b,c} beats the conjectured graph for every n=12,...,200.
