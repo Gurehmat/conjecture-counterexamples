@@ -78,7 +78,7 @@ The two implementations use different representations and formula forms:
 `cga_adjacency` rebuilds the Boolean adjacency matrix and implements
 Equation (1), \(\sqrt{|d(u)^2-d(v)^2|}/\max(d(u),d(v))\).
 
-## Stronger infinite-family evidence: \(K_a\vee K_{b,c}\)
+## Family check for n = 12 to 200: \(K_a\vee K_{b,c}\)
 
 Let \(K_{b,c}\) be the complete bipartite graph with nonempty partite sets
 of sizes \(b\) and \(c\). We searched the three-parameter family

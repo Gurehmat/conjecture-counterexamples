@@ -1,5 +1,7 @@
 # Counterexamples to two graph-invariant conjectures
 
+**Status:** Authors notified by email on 2026-11-28.
+
 Date: 2026-11-28. Not peer reviewed.
 
 The search was done with help from AI coding tools (Claude Code and Codex).
@@ -56,8 +58,8 @@ cGA(G) = Σ over edges uv of √(1 − (min(d(u),d(v)) / max(d(u),d(v)))²).
 
 The conjecture states that, for all n ≥ 6, only K⁻_⌊n/2⌋ ∨ (complement of K_{n−⌊n/2⌋}) maximizes cGA among
 connected graphs of order n, where K⁻ is a complete graph with one edge removed and ∨ is the join.
-The full quotation is in [`COUNTEREXAMPLE.md`](cga-index/COUNTEREXAMPLE.md). Please check the wording against
-the published article. The publisher's abstract says the authors searched exhaustively for 5 ≤ n ≤ 10.
+The full quotation is in [`COUNTEREXAMPLE.md`](cga-index/COUNTEREXAMPLE.md).
+The publisher's abstract says the authors searched exhaustively for 5 ≤ n ≤ 10.
 
 **Counterexample (n = 12):** **K₃ ∨ K₃,₆** has cGA ≈ **33.677571**, while the conjectured graph has
 ≈ **33.048152**. A second graph found by local search (≈ 33.530782) is listed edge by edge in
